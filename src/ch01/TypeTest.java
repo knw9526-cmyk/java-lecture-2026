@@ -1,9 +1,11 @@
+package ch01;
+
 public class TypeTest {
     static void main() {
         //자바에서 타입은 기본 타입 8개
         boolean isBool = true;  //true/false
         char ch = 'a'; //작은 따옴표는 문자 하나만 표시 이때 문자는 전부 정수로 변환 가능함.
-        byte b = 10; /*-128 ~ 127까지 1byte 정수 8bit*/
+        byte b = 10; /*-128 ~ 127까지 1byte 정수 8bit = 1byte*/
         short sh = 10000; //2의 16승
         int num =999999999; //2의 32승
         long long_num = 999999999999999999l;
@@ -24,6 +26,8 @@ public class TypeTest {
         //PI = 4.25;
         System.out.println(PI);
 
+
+        //
 
         int num04 = 10;
         System.out.println(num04*314);
